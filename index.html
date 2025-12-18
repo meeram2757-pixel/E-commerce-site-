@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+      <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="top-wrapper"> 
+<header class="header">
+        <div class="container">
+            <button class="menu-toggle-btn" id="menuToggle"> 
+            <img src="assets/Icon color.png" alt="Menu">
+        </button>
+            <div class="logo">
+                <img src="assets/Logo.svg" alt="INWOOD Logo">
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#hero" class="active">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#categorie">Categories</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-icons">
+    <div class="icon-wrapper">
+        <button class="icon-btn search-btn" id="searchBtnToggle">
+            <img src="assets/Icon color.svg" alt="Search">
+        </button>
+        <div class="dropdown-box" id="searchBox">
+            <input type="text" placeholder="Search products...">
+        </div>
+    </div>
+
+    <div class="icon-wrapper">
+        <button class="icon-btn cart-btn" id="cartBtnToggle">
+            <img src="assets/Icon color-1.svg" alt="Cart">
+        </button>
+        <div class="dropdown-box" id="cartBox">
+            <p>Your cart is empty.</p>
+            <hr>
+            <a href="#" class="see-details">View Cart</a>
+        </div>
+    </div>
+
+    <div class="icon-wrapper">
+        <button class="icon-btn user-btn" id="userBtnToggle">
+            <img src="assets/Icon color-3.svg" alt="User">
+        </button>
+        <div class="dropdown-box" id="userBox">
+            <ul>
+                <li><a href="#">Login</a></li>
+                <li><a href="#">Register</a></li>
+            </ul>
+        </div>
+    </div>
+</div>
+</header>
+<main>
+ <section class="hero-section"id="hero">
+            <div class="container hero-content">
+                <h1>Exclusive Deals of Furniture Collection</h1>
+                <p>Explore different categories. Find the best deals.</p>
+                <button class="btn btn-shop"> <a href="#products" class="btn btn-shop">Shop now</a></button>
+            </div>
+</section>
+</div> 
+        <section class="section-categories"id="categorie" >
+            <div class="container">
+                <h2 class="section-title">Explore by Category</h2>
+                <div class="category-grid-wrapper">
+                    <div class="category-sidebar">
+                        <div class="search-box">
+                            <i class="fas fa-search"></i>
+                            <input type="text" placeholder="Search">
+                        </div>
+                        <ul class="category-list">
+                            <li class="active">Bedroom</li>
+                            <li>Dinning Room</li>
+                            <li>Meeting Room</li>
+                            <li>Workspace</li>
+                            <li>Living Room</li>
+                            <li>Kitchen</li>
+                            <li>Living Space</li>
+                       </ul>
+                        <button class="btn btn-all-categories">
+                            All Categories 
+                        </button>
+                    </div>
+                    <div class="category-grid">
+                        <div class="category-card bedroom">
+                            <h3>Bedroom</h3>
+                            <button class="btn btn-explore-small">Explore</button>
+                        </div>
+                        <div class="category-card placeholder-card meeting-room"></div>
+                        <div class="category-card placeholder-card workspace"></div>
+                        <div class="category-card placeholder-card living-room"></div>
+                        <div class="category-card placeholder-card kitchen"></div>
+                        <div class="category-card placeholder-card dining-room"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-popular-products" id="products">
+            <div class="container">
+                <h2 class="section-title">Popular Products</h2>
+                <div class="product-carousel">
+                    <div class="product-card bg-light-green">
+                        <div class="product-image">
+                            <img src="assets\48550-2-chair-download-free-hq-image_1.png" alt="Armchair"> </div>
+                        <h4>Armchair</h4>
+                        <p class="product-desc">Light single chair</p>
+                        <p class="product-price">$145</p>
+                    </div>
+
+                    <div class="product-card bg-light-blue">
+                        <div class="product-image">
+                            <img src="assets\chair_2.png" alt="Premium Sofa"> </div>
+                        <h4>Premium Sofa</h4>
+                        <p class="product-desc">Light single chair</p>
+                        <p class="product-price">$145</p>
+                    </div>
+
+                    <div class="product-card bg-light-purple">
+                        <div class="product-image">
+                            <img src="assets\unnamed_1.png" alt="Minimal Sofa"> </div>
+                        <h4>Minimal Sofa</h4>
+                        <p class="product-desc">Light single chair</p>
+                        <p class="product-price">$145</p>
+                    </div>
+
+                    <div class="product-card bg-light-orange">
+                        <div class="product-image">
+                            <img src="assets\11-chair-png-image_1.png" alt="Dining Chair"> </div>
+                        <h4>Dining Chair</h4>
+                        <p class="product-desc">Light single chair</p>
+                        <p class="product-price">$145</p>
+                    </div>
+                </div>
+                <div class="carousel-footer">
+                    <div class="carousel-progress"></div>
+                    <button class="btn btn-explore-all">
+                        Explore all items <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+        
+ <section class="section-special-package">
+            <div class="containerr">
+                <h2 class="section-title">Special Package</h2>
+                <div class="package-content-wrapper">
+                    <div class="main-product-display">
+                        <div class="main-product-image">
+                             <button class="quick-view-btn">
+                            </button>
+                        </div>
+                        <div class="main-product-info">
+                            <h3>Larkin Wood Full Set</h3>
+                            <div class="stars">
+                            </div>
+                            <p class="price">$729.99</p>
+                            <button class="btn btn-add-to-cart">
+                                Add to cart</button>
+                        </div>
+                    </div>
+                    <div class="package-details">
+                        
+                        <div class="package-description">
+                            <h4>Description</h4>
+                            <p>Cast Aluminum Outdoor Chaise Lounge As an elegant and classic touch to your outdoor space, this cast Aluminum Chaise Lounge combines the appearance, function and quality all together, offering you with the best experience.</p>
+                            <a href="#" class="see-more">See More 
+                            </a>
+                        </div>
+                        <div class="package-options-list">
+                            <div class="package-option">
+                                <div class="option-placeholder set-1"></div>
+                                <div class="option-info">
+                                    <h5>Living Room Family Set</h5>
+                                    <div class="stars small-stars">
+                                    </div>
+                                    <a href="#" class="see-details">See Details</a>
+                                </div>
+                                <div class="option-price-action">
+                                    <p class="price">$229.99</p>
+                                    <button class="quick-view-icon">
+                                    </button>
+                                </div>
+                            </div>
+                        
+                            <div class="package-option">
+                                <div class="option-placeholder set-2"></div>
+                                <div class="option-info">
+                                    <h5>Living Room Special Set</h5>
+                                    <div class="stars small-stars">
+                                    </div>
+                                    <p class="option-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                                    <a href="#" class="see-more">See More
+                                        </a>
+                                </div>
+                                <div class="option-price-action">
+                                    <p class="price">$329.99</p>
+                                </div>
+                            </div>
+                            <div class="package-option">
+                                <div class="option-placeholder set-3"></div>
+                                <div class="option-info">
+                                    <h5>Living Room Special Set</h5>
+                                    <div class="stars small-stars">
+                                    </div>
+                                    <p class="option-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                                    <a href="#" class="see-more">See More 
+                                    </a>
+                                </div>
+                                <div class="option-price-action">
+                                    <p class="price">$587.99</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-creation">
+    <div class="creation-text-box">
+        <h2>Our Own Creation</h2>
+        <p>Designed in our studio</p>
+        <div class="creation-actions">
+            <p class="more-text">More</p>
+            <div class="arrow-nav">
+                <button class="prev-arrow"></button>
+                <button class="next-arrow"></button>
+            </div>
+        </div>
+    </div>
+    
+    <div class="creation-gallery">
+        <div class="creation-gallery-wrapper ">
+            
+            <div class="gallery-card card-1">
+                <button class="btn btn-explore-rooms">Explore All Rooms</button>
+            </div>
+            
+            <div class="gallery-card card-2"></div>
+
+            <div class="gallery-card card-3"></div>
+
+            <div class="gallery-card card-4"></div>
+            
+        </div>
+    </div>
+</section>
+
+
+  <section class="section-benefits">
+            <div class="container">
+                <h2 class="section-title">Benefits for your expediency</h2>
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <div class="benefit-icon bg-purple-light"> <img src="assets\Group 27.svg" alt="" srcset=""></div>
+                        <h3>Payment Method</h3>
+                        <p>We offer flexible payment options, to make easier.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon bg-orange-light"> <img src="assets\Group 23.svg" alt="" srcset=""></div>
+                        <h3>Return policy</h3>
+                        <p>You can return a product within 30 days.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon bg-green-light"> <img src="assets\Group.svg" alt="" srcset=""></div>
+                        <h3>Customer Support</h3>
+                        <p>Our customer support is 24/7.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-testimonials">
+            <div class="container">
+                <h2 class="section-title">Testimonials</h2>
+                <p class="subtitle">Over 15,000 happy customers.</p>
+                <div class="testimonial-card">
+                    <div class="quote-icon"></div>
+                    <div class="review-placeholder"></div>
+                    <div class="review-content">
+                        <p>"My experience with Mark is a complete sucess, from customer service, wide range of products, clean store, purchasing experience, the newsletter. Thank you."</p>
+                        <p class="reviewer-name">Leona Paul</p>
+                        <p class="reviewer-title">CEO of Floatcom</p>
+                    </div>
+                </div>
+                <div class="review-progress">
+                    <div class="progress-bar"></div>
+                    <a href="#" class="see-all-reviews">See all review </i></a>
+                </div>
+            </div>
+        </section>
+    
+     <section class="section-newsletter" id="contact">
+            <div class="newsletter-content-wrapper">
+                <div class="newsletter-image-placeholder"></div>
+                <div class="newsletter-signup">
+                    <h2>Join Our Newsletter</h2>
+                    <p>Receive exclusive deals, discounts and many offers.</p>
+                    <form>
+                        <input type="email" placeholder="Enter your email" required>
+                        <button type="submit" class="btn btn-subscribe">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    
+    </main>
+<footer class="footer" id="about">
+        <div class="container footer-content-grid">
+            <div class="footer-brand">
+                <div class="logo">
+                    <img src="assets/Logo.svg" alt="INWOOD Logo">
+                </div>
+                <div class="social-icons">
+                    <a href="#"> <img src="assets\facebook .png"></a>
+                    <a href="#"> <img src="assets\icon insta.png"></a>
+                    <a href="#"> <img src="assets\icon linkedinn.png"></a>
+                    <a href="#"> <img src="assets\globe.png"></a>
+                    <a href="#"><img src="assets\icon t.png"></a>
+                </div>
+                <div class="contact-info">
+                    <p class="address-title">Address</p>
+                    <p>+123 654 987</p>
+                    <p>877 The Bronx, NY</p>
+                    <p>14568, USA</p>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <div class="link-group">
+                    <h4>My Account</h4>
+                    <ul>
+                        <li><a href="#">Sign in</a></li>
+                        <li><a href="#">Register</a></li>
+                        <li><a href="#">Order status</a></li>
+                    </ul>
+                </div>
+                <div class="link-group">
+                    <h4>Help</h4>
+                    <ul>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Sizing</a></li>
+                    </ul>
+                </div>
+                <div class="link-group">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="#">All Products</a></li>
+                        <li><a href="#">Bedroom</a></li>
+                        <li><a href="#">Dinning Room</a></li>
+                    </ul>
+                </div>
+                <div class="link-group">
+                    <h4>Legal Stuff</h4>
+                    <ul>
+                        <li><a href="#">Shipping & Delivery</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Privacy & Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>Copyright ©2020 INWOOD. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <div id="imageLightbox" class="lightbox">
+    <span class="close-lightbox">&times;</span>
+    <img class="lightbox-content" id="fullScreenImage">
+</div>
+<script src="script.js"></script>
+</body>
+</html>
